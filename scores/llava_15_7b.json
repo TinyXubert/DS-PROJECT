@@ -1,0 +1,53 @@
+{
+  "fields": [
+    "question_id",
+    "condition",
+    "logits",
+    "conditional_probabilities",
+    "full_vocab_log_normalizer",
+    "choice_mass",
+    "input_tokens"
+  ],
+  "prefix": "USER: ",
+  "suffix": "\nASSISTANT:",
+  "directory": "llava_15_7b_20261127T080530308413Z",
+  "metadata": {
+    "model": "llava_15_7b",
+    "pilot": false,
+    "questions": 15283,
+    "conditions": [
+      "base_original",
+      "base_permuted",
+      "cautious_original",
+      "cautious_permuted"
+    ],
+    "started_utc": "2026-11-27T08:05:30.308643+00:00",
+    "protocol_sha256": "a0dfb5df20f977b414053b4bfd1d103e37df229f8396a7f758767499f577871b",
+    "questions_sha256": "c3703947dac3c491a583c3a0ad758f22e29b3fce242367734e03e2faedbdad77",
+    "source_sha256": "27b7a6084ce48cff322d7090726188b1b0dc6f8ea3ae47ad46cda4b5b7f47942",
+    "model_manifest_sha256": "f9963cccc900d727ae22c538406b69b918e6fec5c8f1a1a6380a13c8473960e3",
+    "device": "NVIDIA A100 80GB PCIe",
+    "physical_gpu": "1",
+    "python": "3.10.20 (main, Jun 11 2026, 15:17:37) [GCC 14.3.0]",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.57.1",
+    "precision": "bfloat16",
+    "attention": "sdpa",
+    "batch_size": 8,
+    "base_weights_updated": false,
+    "test_labels_used_for_fitting": false,
+    "choice_token_ids": [
+      319,
+      350,
+      315,
+      360
+    ],
+    "load_seconds": 2.9621422039926983,
+    "records": 61132,
+    "max_input_tokens_observed": 1228,
+    "scoring_seconds": 1068.1424017130048,
+    "completed_utc": "2026-11-27T08:23:34.874276+00:00",
+    "scores_sha256": "a87628cc54660304f308ed31c856fb06cf6a317d0447362c142b6c8bc1cca897",
+    "peak_gpu_allocated_bytes": 15120205312
+  }
+}

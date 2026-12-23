@@ -1,0 +1,17 @@
+{
+  "locked_utc": "2026-11-27T08:05:26.596047+00:00",
+  "before_corrected_full_inference": true,
+  "earlier_versions": "Earlier interrupted files were not analysed for MMLU test performance. Candidate case-sensitivity correction came from raw exclusion inspection.",
+  "pilot_questions_used": "8 dev-only questions",
+  "files": {
+    "protocol.json": "a0dfb5df20f977b414053b4bfd1d103e37df229f8396a7f758767499f577871b",
+    "data/derived/questions.jsonl": "c3703947dac3c491a583c3a0ad758f22e29b3fce242367734e03e2faedbdad77",
+    "data/derived/frozen.json": "bc358325bba6b31a1681a207a289d8a23ebaf03939593cab87461e5ede722a6d",
+    "prepare_data.py": "c9ae33f35daa88996bffffdb707566b8f73c93257c1c156435fb1114d4cd51c8",
+    "infer.py": "27b7a6084ce48cff322d7090726188b1b0dc6f8ea3ae47ad46cda4b5b7f47942",
+    "analyze.py": "854b74767777ebaafd86abb84511173c111ca11c62ec46d75fda994f765b1ddb",
+    "verify.py": "b859d8cbe8486bd6cd425ae0f438a1d8f97eb1ad47113634a14aa938b34e6ecd",
+    "make_notebooks.py": "764a77c2d5bfb01db0185e33e923e140ebc4167a196818a05120b8bd4979ba11",
+    "run_study.py": "1530808dcddcee29aaf80b1cdba3b4cb0cdda4946f0d248053f9e08d50f510fb"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "dataset": "cais/mmlu",
+  "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+  "sources": [
+    "https://huggingface.co/datasets/cais/mmlu",
+    "https://github.com/hendrycks/test"
+  ],
+  "license": "MIT per pinned upstream data card",
+  "observation_unit": "one normalized original question",
+  "variables": [
+    "question",
+    "subject",
+    "four answer choices",
+    "reference answer index"
+  ],
+  "actual_roles": {
+    "calibration": 743,
+    "decision": 743,
+    "pipeline_check": 277,
+    "test": 13797
+  },
+  "cleaning_audit": "data/derived/audit.json",
+  "row_exclusions": "data/derived/exclusions.json",
+  "representativeness": "academic benchmark with unequal subject counts; duplicates/conflicts removed; not student traffic",
+  "privacy": "public benchmark; no participant or student chat collection",
+  "known_risks": [
+    "possible pretraining exposure",
+    "exam-style reference ambiguity or outdated facts",
+    "screening changes benchmark composition",
+    "no observed human checking outcomes"
+  ],
+  "auxiliary_train_used": false,
+  "cleaning_revision": "Case-sensitive NFC choices preserve genotype/symbol distinctions; five valid test records restored before performance analysis."
+}

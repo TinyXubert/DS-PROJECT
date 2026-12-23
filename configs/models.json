@@ -1,0 +1,4 @@
+{
+  "qwen3_vl_8b": {"path": "/models/QWEN3-VL-8B-Instruct", "repository": "Qwen/Qwen3-VL-8B-Instruct", "class": "Qwen3VLForConditionalGeneration", "license": "Apache-2.0", "completion": "A/B without leading space"},
+  "llava_15_7b": {"path": "/models/llava-1.5-7b-hf", "repository": "llava-hf/llava-1.5-7b-hf", "class": "LlavaForConditionalGeneration", "license": "Llama 2 Community License per official model card", "completion": "space then A/B"}
+}

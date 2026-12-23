@@ -1,0 +1,65 @@
+{
+  "id": "llava_15_7b",
+  "path": "/models/llava-1.5-7b-hf",
+  "repository": "llava-hf/llava-1.5-7b-hf",
+  "class": "LlavaForConditionalGeneration",
+  "license": "Llama 2 Community License per official model card",
+  "completion": "space then A/B",
+  "recorded_utc": "2026-10-11T08:31:46.977910+00:00",
+  "local_checkpoint_files": {
+    "config.json": {
+      "bytes": 950,
+      "sha256": "0bde54495c54bcc346064a0d314b010d1c4d3ca7f7e583b6f711949a35352c0f"
+    },
+    "configuration.json": {
+      "bytes": 76,
+      "sha256": "7f5e4dab8f262b1731914cb110764c86dbfc0459a136de7cc3ae4ae375edc828"
+    },
+    "generation_config.json": {
+      "bytes": 141,
+      "sha256": "3a6dc8c202be258023f58a03f804bdcacf138b8a2cc7492be2530e16945a0951"
+    },
+    "model-00001-of-00003.safetensors": {
+      "bytes": 4992930200,
+      "sha256": "c11dbf016ee7d35ee130c19b67e20eb04873996006f424b7bcbd453b6517ee66"
+    },
+    "model-00002-of-00003.safetensors": {
+      "bytes": 4957878440,
+      "sha256": "46df6c6e5fad297fe7fbca4963dcf180cb1d0528cabc884d1f603311fed01328"
+    },
+    "model-00003-of-00003.safetensors": {
+      "bytes": 4176137408,
+      "sha256": "4f06177c37ca13944e73b57dd6d051767b950dffc12400c700dfa2509c24c697"
+    },
+    "model.safetensors.index.json": {
+      "bytes": 70128,
+      "sha256": "73af906b5ac12aea6eddf104d482d2a50bca30b20d61ee9f6c5269d3427a6991"
+    },
+    "preprocessor_config.json": {
+      "bytes": 505,
+      "sha256": "a8d5e64ee5c07ff6d70142856d178ac39d0563da3612e32110fa824f5337b7a1"
+    },
+    "processor_config.json": {
+      "bytes": 173,
+      "sha256": "fef918d6ba333f72a066877965bc4a162308568ba62aa90c806caedf7b45d64e"
+    },
+    "special_tokens_map.json": {
+      "bytes": 552,
+      "sha256": "358c249e2fb29060c6b73157d428853b0c48710deffc8ee670ab1013880946c9"
+    },
+    "tokenizer.json": {
+      "bytes": 3619380,
+      "sha256": "30e1294abd835edfebb24618fce6f47c21ffb2b2802520d150bdee0b808b47cb"
+    },
+    "tokenizer.model": {
+      "bytes": 499723,
+      "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+    },
+    "tokenizer_config.json": {
+      "bytes": 1451,
+      "sha256": "79b7f1ebceddf7235f3791c387d781818b0c7e7cf868d0e4f71896a55b949833"
+    }
+  },
+  "upstream_revision": "not recorded in local checkpoint; content hashes identify the executed local files",
+  "weights_redistributed": false
+}

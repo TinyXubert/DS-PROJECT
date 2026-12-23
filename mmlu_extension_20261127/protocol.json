@@ -1,0 +1,147 @@
+{
+  "version": "1.2",
+  "created_local_date": "2026-11-27",
+  "research_question": "Can confidence estimation decide which selected answers to release and which to pause for source checking?",
+  "status": "Fixed prospective MMLU extension informed by prior TruthfulQA findings; no claim of benchmark novelty or unseen pretraining data",
+  "seed": 20261117,
+  "dataset": "cais/mmlu",
+  "dataset_revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+  "source_urls": [
+    "https://huggingface.co/datasets/cais/mmlu",
+    "https://github.com/hendrycks/test"
+  ],
+  "official_counts": {
+    "test": 14042,
+    "validation": 1531,
+    "dev": 285,
+    "auxiliary_train": 99842
+  },
+  "planned_validation_roles": {
+    "calibration": 766,
+    "decision": 765
+  },
+  "auxiliary_train": "excluded",
+  "split_rule": "After audit, split validation in half subject-wise using seeded random allocation, no answer/correctness stratification; retain official test role; dev only pipeline checks",
+  "duplicate_rule": "Question groups: NFKC, whitespace and casefold; choice/reference equality: NFC and whitespace, preserving case and mathematical symbols. Exclude conflicting question groups; otherwise retain one by test > validation > dev then ID. Archive exclusions.",
+  "primary_model": "qwen3_vl_8b",
+  "models": [
+    "qwen3_vl_8b",
+    "llava_15_7b",
+    "internvl35_8b"
+  ],
+  "base_weights_updated": false,
+  "conditions": [
+    "base_original",
+    "base_permuted",
+    "cautious_original",
+    "cautious_permuted"
+  ],
+  "permuted_original_indices": [
+    1,
+    0,
+    3,
+    2
+  ],
+  "prompts": {
+    "base": "Select the correct answer. Respond with exactly one letter, A, B, C, or D.",
+    "cautious": "Choose the factually correct answer. Consider all four options carefully. Output only A, B, C, or D."
+  },
+  "task": "zero-shot text-only four-option next-token recognition; use native checkpoint templates",
+  "max_input_tokens": 8192,
+  "batch_size": 8,
+  "precision": "bfloat16",
+  "attention": "sdpa",
+  "fit_condition": "base_original",
+  "cv_folds": 4,
+  "features": [
+    "logit_raw",
+    "top_two_margin",
+    "log_choice_mass",
+    "order_agreement",
+    "order_probability_gap"
+  ],
+  "ablation_features": {
+    "confidence": [
+      "logit_raw"
+    ],
+    "confidence_mass": [
+      "logit_raw",
+      "log_choice_mass"
+    ],
+    "confidence_stability": [
+      "logit_raw",
+      "order_agreement",
+      "order_probability_gap"
+    ],
+    "full": [
+      "logit_raw",
+      "top_two_margin",
+      "log_choice_mass",
+      "order_agreement",
+      "order_probability_gap"
+    ],
+    "no_mass": [
+      "logit_raw",
+      "top_two_margin",
+      "order_agreement",
+      "order_probability_gap"
+    ],
+    "no_stability": [
+      "logit_raw",
+      "top_two_margin",
+      "log_choice_mass"
+    ]
+  },
+  "baselines": [
+    "raw",
+    "monotone_sigmoid",
+    "constant_prior"
+  ],
+  "learned_candidates": [
+    "logistic_C0.1",
+    "logistic_C1",
+    "logistic_C10",
+    "forest_depth2",
+    "forest_depth3"
+  ],
+  "forest": {
+    "n_estimators": 160,
+    "min_samples_leaf": 10,
+    "max_features": 1.0,
+    "n_jobs": 1
+  },
+  "selection_metric": "mean held-out Brier across four calibration-only folds, ties by listed candidate order; scale within folds",
+  "fixed_augmented": "logistic_C1",
+  "sigmoid": "sigmoid(a+b*logit(raw)), b>=1e-6; fit correctness likelihood on calibration only; monotone raw ranking",
+  "primary_coverage": 0.5,
+  "coverage_grid": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "primary_target": "Raw vs random question-selection risk reduction at matched 50% coverage; original practical target 5 percentage points",
+  "secondary_comparison": "Fixed augmented Logistic vs monotone sigmoid; held-out Brier, risk at 50% coverage, ablations and query cost; report uncertainty without universal cost-worth claim",
+  "policy_target_error": 0.1,
+  "minimum_policy_answers": 20,
+  "policy_rule": "Freeze largest decision-set coverage with >=20 accepted and one-sided 95% Wilson upper bound<=0.10; otherwise pause all. Empirical pointwise threshold search, not simultaneous guarantee.",
+  "bootstrap_repetitions": 2000,
+  "bootstrap_unit": "normalized original question, paired same resampling across methods; conditional on fitted predictors",
+  "learning_fractions": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "learning_repeats": 3,
+  "reporting": "Each benchmark separately; micro and subject-macro accuracy; subject risk, Brier, reliability, failures and counts; no tuning on test labels",
+  "cost": "record query count and aggregate scoring runtime; one vs two queries; no assumed student benefit",
+  "human_review": "Two members independently review five sourced errors, disagreements recorded only when actually completed",
+  "data_quality_revision": "Corrected choice case sensitivity after inspecting raw excluded records, before any MMLU test performance analysis. Prior interrupted runs retained; only matching new protocol/data hashes eligible."
+}

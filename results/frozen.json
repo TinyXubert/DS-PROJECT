@@ -1,0 +1,15 @@
+{
+  "frozen_utc": "2026-11-27T08:02:54.840839+00:00",
+  "protocol_sha256": "a0dfb5df20f977b414053b4bfd1d103e37df229f8396a7f758767499f577871b",
+  "questions_sha256": "c3703947dac3c491a583c3a0ad758f22e29b3fce242367734e03e2faedbdad77",
+  "raw_manifest_sha256": "286bf77a12b067c1592788d2276fe64562600c1e8ee6041b4fdc9f70ff82749a",
+  "audit_sha256": "3c264c2cba0c59e940c42f1d1c11661cd58ac2f4e36601edd4ab34e1e88af238",
+  "source_sha256": "c9ae33f35daa88996bffffdb707566b8f73c93257c1c156435fb1114d4cd51c8",
+  "counts": {
+    "calibration": 743,
+    "decision": 743,
+    "pipeline_check": 277,
+    "test": 13797
+  },
+  "note": "Frozen before scoring under corrected cleaning; earlier unanalysed score files retained. No performance results used in this correction."
+}

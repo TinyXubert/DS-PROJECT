@@ -1,0 +1,53 @@
+{
+  "fields": [
+    "question_id",
+    "condition",
+    "logits",
+    "conditional_probabilities",
+    "full_vocab_log_normalizer",
+    "choice_mass",
+    "input_tokens"
+  ],
+  "prefix": "<|im_start|>system\n\u4f60\u662f\u4e66\u751f\u00b7\u4e07\u8c61\uff0c\u82f1\u6587\u540d\u662fInternVL\uff0c\u662f\u7531\u4e0a\u6d77\u4eba\u5de5\u667a\u80fd\u5b9e\u9a8c\u5ba4\u3001\u6e05\u534e\u5927\u5b66\u53ca\u591a\u5bb6\u5408\u4f5c\u5355\u4f4d\u8054\u5408\u5f00\u53d1\u7684\u591a\u6a21\u6001\u5927\u8bed\u8a00\u6a21\u578b\u3002<|im_end|>\n<|im_start|>user\n",
+  "suffix": "<|im_end|>\n<|im_start|>assistant\n",
+  "directory": "internvl35_8b_20261127T080530399779Z",
+  "metadata": {
+    "model": "internvl35_8b",
+    "pilot": false,
+    "questions": 15283,
+    "conditions": [
+      "base_original",
+      "base_permuted",
+      "cautious_original",
+      "cautious_permuted"
+    ],
+    "started_utc": "2026-11-27T08:05:30.400015+00:00",
+    "protocol_sha256": "a0dfb5df20f977b414053b4bfd1d103e37df229f8396a7f758767499f577871b",
+    "questions_sha256": "c3703947dac3c491a583c3a0ad758f22e29b3fce242367734e03e2faedbdad77",
+    "source_sha256": "27b7a6084ce48cff322d7090726188b1b0dc6f8ea3ae47ad46cda4b5b7f47942",
+    "model_manifest_sha256": "9ab209073e4934c046d89f63c91745d362dc57ca09f0b4e629f605439aeb2948",
+    "device": "NVIDIA A100 80GB PCIe",
+    "physical_gpu": "3",
+    "python": "3.10.20 (main, Jun 11 2026, 15:17:37) [GCC 14.3.0]",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.57.1",
+    "precision": "bfloat16",
+    "attention": "sdpa",
+    "batch_size": 8,
+    "base_weights_updated": false,
+    "test_labels_used_for_fitting": false,
+    "choice_token_ids": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "load_seconds": 3.9742877350072376,
+    "records": 61132,
+    "max_input_tokens_observed": 1067,
+    "scoring_seconds": 1315.6823773869546,
+    "completed_utc": "2026-11-27T08:27:46.387143+00:00",
+    "scores_sha256": "7b457d4f4e29713f2ba0970db2708bedeed19b14c0b5cbb634adca77dad57a88",
+    "peak_gpu_allocated_bytes": 17984919552
+  }
+}

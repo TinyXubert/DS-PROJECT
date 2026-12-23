@@ -1,0 +1,37 @@
+{
+  "official_counts": {
+    "test": 14042,
+    "validation": 1531,
+    "dev": 285
+  },
+  "retained_counts": {
+    "calibration": 743,
+    "decision": 743,
+    "pipeline_check": 277,
+    "test": 13797
+  },
+  "eligible_questions": 15560,
+  "retained_subjects": 57,
+  "exclusions": 298,
+  "exclusion_reasons": {
+    "identical_normalized_choices": 13,
+    "duplicate_question_conflicting_choices_or_reference": 145,
+    "duplicate_question_keep_test_then_validation_then_dev": 140
+  },
+  "duplicate_groups": 201,
+  "cross_split_duplicate_groups": 44,
+  "test_priority_retained": true,
+  "no_question_group_crosses_roles": true,
+  "split_uses_labels": false,
+  "split_seed": 20261117,
+  "proposed_before_cleaning": {
+    "calibration": 766,
+    "decision": 765
+  },
+  "actual_validation_roles": {
+    "calibration": 743,
+    "decision": 743
+  },
+  "model_outputs_used_for_cleaning_or_split": false,
+  "earlier_unanalysed_score_files_retained": true
+}
